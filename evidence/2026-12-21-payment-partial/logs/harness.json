@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "actual": "tesSUCCESS",
+      "case": "preflight_direct_xrp_ok",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_AMOUNT",
+      "case": "zero_amount",
+      "expected": "temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_AMOUNT",
+      "case": "negative_amount",
+      "expected": "temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "actual": "temDST_NEEDED",
+      "case": "missing_destination",
+      "expected": "temDST_NEEDED",
+      "pass": true
+    },
+    {
+      "actual": "temREDUNDANT",
+      "case": "destination_is_source_redundant",
+      "expected": "temREDUNDANT",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS",
+      "case": "self_payment_with_paths_allowed_preflight",
+      "expected": "tesSUCCESS",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SEND_XRP_MAX",
+      "case": "send_max_on_xrp_direct",
+      "expected": "temBAD_SEND_XRP_MAX",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SEND_XRP_PATHS",
+      "case": "paths_on_xrp_direct",
+      "expected": "temBAD_SEND_XRP_PATHS",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SEND_XRP_PARTIAL",
+      "case": "partial_flag_on_xrp_direct",
+      "expected": "temBAD_SEND_XRP_PARTIAL",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SEND_XRP_LIMIT",
+      "case": "limit_quality_on_xrp_direct",
+      "expected": "temBAD_SEND_XRP_LIMIT",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_SEND_XRP_NO_DIRECT",
+      "case": "no_ripple_direct_on_xrp_direct",
+      "expected": "temBAD_SEND_XRP_NO_DIRECT",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_AMOUNT",
+      "case": "deliver_min_without_partial_flag",
+      "expected": "temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_AMOUNT",
+      "case": "deliver_min_above_amount",
+      "expected": "temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_AMOUNT",
+      "case": "deliver_min_asset_mismatch",
+      "expected": "temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "actual": "temBAD_AMOUNT",
+      "case": "send_max_zero",
+      "expected": "temBAD_AMOUNT",
+      "pass": true
+    },
+    {
+      "actual": "temDISABLED",
+      "case": "mpt_payment_amendment_blocked",
+      "expected": "temDISABLED",
+      "pass": true
+    },
+    {
+      "actual": "amendment-blocked:featureCredentials",
+      "case": "credential_ids_amendment_blocked",
+      "expected": "amendment-blocked:featureCredentials",
+      "pass": true
+    },
+    {
+      "actual": "amendment-blocked:featurePermissionedDEX",
+      "case": "domain_id_amendment_blocked",
+      "expected": "amendment-blocked:featurePermissionedDEX",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_DST",
+      "case": "preclaim_missing_dst_iou",
+      "expected": "tecNO_DST",
+      "pass": true
+    },
+    {
+      "actual": "telNO_DST_PARTIAL",
+      "case": "preclaim_partial_cannot_create_account",
+      "expected": "telNO_DST_PARTIAL",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_DST_INSUF_XRP",
+      "case": "preclaim_insufficient_to_create_account",
+      "expected": "tecNO_DST_INSUF_XRP",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS:creates-account",
+      "case": "preclaim_creates_account_at_reserve",
+      "expected": "tesSUCCESS:creates-account",
+      "pass": true
+    },
+    {
+      "actual": [
+        "tecDST_TAG_NEEDED",
+        "tesSUCCESS"
+      ],
+      "case": "preclaim_dest_tag_needed",
+      "expected": [
+        "tecDST_TAG_NEEDED",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "actual": "telBAD_PATH_COUNT",
+      "case": "preclaim_path_count_too_large",
+      "expected": "telBAD_PATH_COUNT",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS:delivered=5000000",
+      "case": "direct_xrp_valid",
+      "expected": "tesSUCCESS:delivered=5000000",
+      "pass": true
+    },
+    {
+      "actual": [
+        95000000,
+        55000000
+      ],
+      "case": "direct_xrp_balances",
+      "expected": [
+        95000000,
+        55000000
+      ],
+      "pass": true
+    },
+    {
+      "actual": "tecUNFUNDED_PAYMENT",
+      "case": "direct_xrp_unfunded_below_reserve_plus_amount",
+      "expected": "tecUNFUNDED_PAYMENT",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS:delivered=5000000",
+      "case": "direct_xrp_exact_reserve_boundary_ok",
+      "expected": "tesSUCCESS:delivered=5000000",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_PERMISSION",
+      "case": "direct_xrp_pseudo_account_destination",
+      "expected": "tecNO_PERMISSION",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_PERMISSION",
+      "case": "direct_xrp_deposit_auth_blocked",
+      "expected": "tecNO_PERMISSION",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS:delivered=20000000",
+      "case": "direct_xrp_deposit_auth_preauthorized",
+      "expected": "tesSUCCESS:delivered=20000000",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS:delivered=5000000",
+      "case": "direct_xrp_deposit_auth_anti_wedge_exception",
+      "expected": "tesSUCCESS:delivered=5000000",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS:delivered=5000000",
+      "case": "ripple_full_delivery",
+      "expected": "tesSUCCESS:delivered=5000000",
+      "pass": true
+    },
+    {
+      "actual": "tecPATH_PARTIAL",
+      "case": "ripple_shortfall_without_partial",
+      "expected": "tecPATH_PARTIAL",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS:delivered=4000000:partial",
+      "case": "ripple_partial_delivery_above_deliver_min",
+      "expected": "tesSUCCESS:delivered=4000000:partial",
+      "pass": true
+    },
+    {
+      "actual": "tecPATH_PARTIAL",
+      "case": "ripple_partial_below_deliver_min",
+      "expected": "tecPATH_PARTIAL",
+      "pass": true
+    },
+    {
+      "actual": "tecPATH_PARTIAL",
+      "case": "ripple_send_max_caps_delivery",
+      "expected": "tecPATH_PARTIAL",
+      "pass": true
+    },
+    {
+      "actual": "tecNO_PERMISSION",
+      "case": "ripple_deposit_auth_blocked",
+      "expected": "tecNO_PERMISSION",
+      "pass": true
+    },
+    {
+      "actual": "tesSUCCESS:delivered=5000000",
+      "case": "ripple_deposit_auth_preauthorized",
+      "expected": "tesSUCCESS:delivered=5000000",
+      "pass": true
+    },
+    {
+      "actual": "72dc7d1233af31b4bbe7daae4056eef9e4862f511e0e73bd7dce6d5722cfb64f",
+      "case": "partial_payment_canonical_sha256_full",
+      "expected": "72dc7d1233af31b4bbe7daae4056eef9e4862f511e0e73bd7dce6d5722cfb64f",
+      "pass": true
+    }
+  ],
+  "overall_pass": true,
+  "partial_payment_canonical_sha256": "72dc7d1233af31b4bbe7daae4056eef9e4862f511e0e73bd7dce6d5722cfb64f",
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}
